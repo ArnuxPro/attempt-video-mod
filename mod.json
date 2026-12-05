@@ -23,7 +23,9 @@
 				"dialog": "open",
 				"filters": [
 					{
-						"files": ["*.mp4"],
+						"files": [
+							"*.mp4"
+						],
 						"description": "MP4 video"
 					}
 				]
@@ -55,6 +57,12 @@
 				"slider": true,
 				"input": true
 			}
+		},
+		"pause-level": {
+			"type": "bool",
+			"name": "Pause level during video",
+			"description": "Pauses the level while the video plays and resumes it when the video ends or is skipped.",
+			"default": true
 		}
 	}
 }
