@@ -1,0 +1,60 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074"
+	},
+	"version": "v1.0.0",
+	"id": "ArnuxPro.attempt-video",
+	"name": "Attempt Video",
+	"developer": "ArnuxPro",
+	"description": "Plays an MP4 of your choice every N attempts.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enabled",
+			"default": true
+		},
+		"video": {
+			"type": "file",
+			"name": "Video (MP4)",
+			"description": "Pick the MP4 file to play.",
+			"default": "",
+			"control": {
+				"dialog": "open",
+				"filters": [
+					{
+						"files": ["*.mp4"],
+						"description": "MP4 video"
+					}
+				]
+			}
+		},
+		"interval": {
+			"type": "int",
+			"name": "Play every N attempts",
+			"description": "The video plays each time your attempt count is a multiple of this number.",
+			"default": 10,
+			"min": 1,
+			"max": 500,
+			"control": {
+				"arrows": true,
+				"big-arrows": true,
+				"slider": true,
+				"input": true
+			}
+		},
+		"volume": {
+			"type": "int",
+			"name": "Volume",
+			"description": "Video volume (0-100%).",
+			"default": 50,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"arrows": false,
+				"slider": true,
+				"input": true
+			}
+		}
+	}
+}
